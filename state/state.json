@@ -1,12 +1,6 @@
 {
-  "nextPostAt": "2026-11-28T16:16:00.000Z",
+  "nextPostAt": "2026-11-29T00:03:00.000Z",
   "history": [
-    {
-      "at": "2026-09-27T09:01:10.407Z",
-      "topicKey": "health:kids:sleep",
-      "title": "Restful Nights: A Quick Sleep Routine Checklist for School-Aged Kids",
-      "permlink": "restful-nights-a-quick-sleep-routine-checklist-for-school-aged-kids-mujl9v9b"
-    },
     {
       "at": "2026-09-27T10:55:27.256Z",
       "topicKey": "technology:parents:smart-home",
@@ -1186,6 +1180,14 @@
       "permlink": "how-to-keep-your-very-first-crypto-wallet-safe-and-sound-mx03nm0t",
       "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
       "firstSentence": "Digital storage systems rely entirely on exact access credentials to confirm who owns stored information."
+    },
+    {
+      "at": "2026-11-28T16:24:22.292Z",
+      "topicKey": "lifestyle:parents:morning",
+      "title": "A Practical One-Day Routine to Stop Feeling Rushed with Kids and Work",
+      "permlink": "a-practical-one-day-routine-to-stop-feeling-rushed-with-kids-and-work-mx0men0t",
+      "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
+      "firstSentence": "Moving just two simple morning tasks to the night before cuts half the tension out of your household's early routine."
     }
   ]
 }
