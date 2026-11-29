@@ -1,12 +1,6 @@
 {
-  "nextPostAt": "2026-11-29T00:03:00.000Z",
+  "nextPostAt": "2026-11-29T11:01:00.000Z",
   "history": [
-    {
-      "at": "2026-09-27T10:55:27.256Z",
-      "topicKey": "technology:parents:smart-home",
-      "title": "Making Your Smart Home Safe: A Simple Guide for Busy Parents",
-      "permlink": "making-your-smart-home-safe-a-simple-guide-for-busy-parents-mujpctye"
-    },
     {
       "at": "2026-09-27T20:02:43.949Z",
       "topicKey": "lifestyle:students:hobbies",
@@ -1188,6 +1182,14 @@
       "permlink": "a-practical-one-day-routine-to-stop-feeling-rushed-with-kids-and-work-mx0men0t",
       "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
       "firstSentence": "Moving just two simple morning tasks to the night before cuts half the tension out of your household's early routine."
+    },
+    {
+      "at": "2026-11-29T03:17:03.377Z",
+      "topicKey": "technology:enthusiasts:backups",
+      "title": "A Clear Look at Data Backups and Common Storage Myths",
+      "permlink": "a-clear-look-at-data-backups-and-common-storage-myths-mx19pyxn",
+      "opening": "a common belief that turns out to be only half true",
+      "firstSentence": "Syncing your phone to cloud storage keeps your files updated across devices, but relying on it as a true backup strategy works only half the time."
     }
   ]
 }
