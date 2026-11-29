@@ -1,12 +1,6 @@
 {
-  "nextPostAt": "2026-11-29T11:01:00.000Z",
+  "nextPostAt": "2026-11-29T20:44:00.000Z",
   "history": [
-    {
-      "at": "2026-09-27T20:02:43.949Z",
-      "topicKey": "lifestyle:students:hobbies",
-      "title": "Beyond the Books: 6 Small Swaps to Find a Hobby You Actually Keep",
-      "permlink": "beyond-the-books-6-small-swaps-to-find-a-hobby-you-actually-keep-muk8wmwk"
-    },
     {
       "at": "2026-09-28T04:01:17.145Z",
       "topicKey": "technology:students:passkeys",
@@ -1190,6 +1184,14 @@
       "permlink": "a-clear-look-at-data-backups-and-common-storage-myths-mx19pyxn",
       "opening": "a common belief that turns out to be only half true",
       "firstSentence": "Syncing your phone to cloud storage keeps your files updated across devices, but relying on it as a true backup strategy works only half the time."
+    },
+    {
+      "at": "2026-11-29T12:34:04.918Z",
+      "topicKey": "health:seniors:balance",
+      "title": "Six Simple Daily Swaps for Better Balance and Flexibility After 60",
+      "permlink": "six-simple-daily-swaps-for-better-balance-and-flexibility-after-60-mx1tmc9h",
+      "opening": "a clear statement of what the reader will be able to do after reading",
+      "firstSentence": "By the end of this guide, you will be able to swap six common daily habits for safer, low-impact movements that build steady balance and flexibility right at home."
     }
   ]
 }
