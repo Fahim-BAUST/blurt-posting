@@ -1,12 +1,6 @@
 {
-  "nextPostAt": "2026-11-29T20:44:00.000Z",
+  "nextPostAt": "2026-11-30T04:31:00.000Z",
   "history": [
-    {
-      "at": "2026-09-28T04:01:17.145Z",
-      "topicKey": "technology:students:passkeys",
-      "title": "A Student's Guide to Passkeys and 2FA: Keep Your Accounts Safe Without the Headache",
-      "permlink": "a-student-s-guide-to-passkeys-and-2fa-keep-your-accounts-safe-without-the-headache-mukq02bu"
-    },
     {
       "at": "2026-09-28T13:01:56.050Z",
       "topicKey": "crypto:holders:defi",
@@ -1192,6 +1186,14 @@
       "permlink": "six-simple-daily-swaps-for-better-balance-and-flexibility-after-60-mx1tmc9h",
       "opening": "a clear statement of what the reader will be able to do after reading",
       "firstSentence": "By the end of this guide, you will be able to swap six common daily habits for safer, low-impact movements that build steady balance and flexibility right at home."
+    },
+    {
+      "at": "2026-11-29T20:58:41.507Z",
+      "topicKey": "lifestyle:retirees:hobbies",
+      "title": "Finding New Interests and Making Them Stick in Retirement",
+      "permlink": "finding-new-interests-and-making-them-stick-in-retirement-mx2bn9yr",
+      "opening": "a brief, concrete everyday situation written in the third person (\"Most people...\", \"A lot of parents...\")",
+      "firstSentence": "A lot of retirees wake up during their first few months of freedom with a quiet house, a cup of coffee, and hours of open time that suddenly feel surprisingly hard to fill."
     }
   ]
 }
