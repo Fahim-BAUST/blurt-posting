@@ -1,12 +1,6 @@
 {
-  "nextPostAt": "2026-12-01T10:41:00.000Z",
+  "nextPostAt": "2026-12-02T04:42:00.000Z",
   "history": [
-    {
-      "at": "2026-09-29T07:01:49.319Z",
-      "topicKey": "crypto:beginners:blockchain-basics",
-      "title": "Blockchain Unlocked: Separating Common Myths from Reality",
-      "permlink": "blockchain-unlocked-separating-common-myths-from-reality-mumbw34m"
-    },
     {
       "at": "2026-09-29T15:48:36.899Z",
       "topicKey": "health:young-adults:veg-fruit",
@@ -1198,6 +1192,14 @@
       "permlink": "a-practical-security-checklist-to-protect-small-business-accounts-with-passkeys-and-2fa-mx44d8dl",
       "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
       "firstSentence": "Replacing traditional passwords with passkeys and multi-step verification cuts off nearly all unauthorized access attempts on your business accounts before they start."
+    },
+    {
+      "at": "2026-12-01T20:55:20.869Z",
+      "topicKey": "crypto:skeptics:dyor",
+      "title": "Sorting Truth from Hype: A Sceptic's Approach to Crypto Research",
+      "permlink": "sorting-truth-from-hype-a-sceptic-s-approach-to-crypto-research-mx56ensl",
+      "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
+      "firstSentence": "How much of your hard-earned money would you bet on a promise you found in a random chat room?"
     }
   ]
 }
