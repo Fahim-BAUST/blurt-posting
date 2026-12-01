@@ -1,12 +1,6 @@
 {
-  "nextPostAt": "2026-11-30T20:25:00.000Z",
+  "nextPostAt": "2026-12-01T10:41:00.000Z",
   "history": [
-    {
-      "at": "2026-09-28T22:03:07.843Z",
-      "topicKey": "lifestyle:parents:reading",
-      "title": "Finding Time to Read: A Realistic Plan for Busy Parents",
-      "permlink": "finding-time-to-read-a-realistic-plan-for-busy-parents-mulsnbks"
-    },
     {
       "at": "2026-09-29T07:01:49.319Z",
       "topicKey": "crypto:beginners:blockchain-basics",
@@ -1196,6 +1190,14 @@
       "permlink": "small-daily-adjustments-that-lift-your-mood-in-your-40s-and-50s-mx38pi5u",
       "opening": "a common mistake people make, stated plainly",
       "firstSentence": "Most people try to fix a low mood by waiting for a big vacation or attempting a total lifestyle overhaul on a Monday morning."
+    },
+    {
+      "at": "2026-12-01T03:10:29.233Z",
+      "topicKey": "technology:small-business:passkeys",
+      "title": "A Practical Security Checklist to Protect Small Business Accounts with Passkeys and 2FA",
+      "permlink": "a-practical-security-checklist-to-protect-small-business-accounts-with-passkeys-and-2fa-mx44d8dl",
+      "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
+      "firstSentence": "Replacing traditional passwords with passkeys and multi-step verification cuts off nearly all unauthorized access attempts on your business accounts before they start."
     }
   ]
 }
