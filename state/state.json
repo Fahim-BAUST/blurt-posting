@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-02T04:42:00.000Z",
+  "nextPostAt": "2026-12-03T01:34:00.000Z",
   "history": [
-    {
-      "at": "2026-09-29T15:48:36.899Z",
-      "topicKey": "health:young-adults:veg-fruit",
-      "title": "Adding More Plants to Your Plate: A Simple Guide for Busy Adults",
-      "permlink": "adding-more-plants-to-your-plate-a-simple-guide-for-busy-adults-mumupjgi",
-      "opening": "a clear statement of what the reader will be able to do after reading",
-      "firstSentence": "By the end of this post, you will be able to incorporate more fruits and vegetables into your daily routine without spending hours in the kitchen or breaking your budget."
-    },
     {
       "at": "2026-09-30T01:01:31.278Z",
       "topicKey": "lifestyle:retirees:green",
@@ -1200,6 +1192,14 @@
       "permlink": "sorting-truth-from-hype-a-sceptic-s-approach-to-crypto-research-mx56ensl",
       "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
       "firstSentence": "How much of your hard-earned money would you bet on a promise you found in a random chat room?"
+    },
+    {
+      "at": "2026-12-02T16:46:35.515Z",
+      "topicKey": "technology:parents:ai-safety",
+      "title": "AI Tools at Home: Simple Safety Tips for Parents",
+      "permlink": "ai-tools-at-home-simple-safety-tips-for-parents-mx6cymnr",
+      "opening": "a common belief that turns out to be only half true",
+      "firstSentence": "Many parents think that AI tools are either totally safe or completely risky – a belief that turns out to be only half true."
     }
   ]
 }
