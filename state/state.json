@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-03T01:34:00.000Z",
+  "nextPostAt": "2026-12-04T03:04:00.000Z",
   "history": [
-    {
-      "at": "2026-09-30T01:01:31.278Z",
-      "topicKey": "lifestyle:retirees:green",
-      "title": "Gentle Eco Swaps to Make Your Home Greener at Your Own Pace",
-      "permlink": "gentle-eco-swaps-to-make-your-home-greener-at-your-own-pace-munegl31",
-      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
-      "firstSentence": "Vegetable peels, coffee grounds, and tea bags make up a huge chunk of the garbage generated in a typical kitchen every week."
-    },
     {
       "at": "2026-09-30T09:01:30.299Z",
       "topicKey": "technology:small-business:open-source",
@@ -1200,6 +1192,14 @@
       "permlink": "ai-tools-at-home-simple-safety-tips-for-parents-mx6cymnr",
       "opening": "a common belief that turns out to be only half true",
       "firstSentence": "Many parents think that AI tools are either totally safe or completely risky – a belief that turns out to be only half true."
+    },
+    {
+      "at": "2026-12-03T18:53:22.205Z",
+      "topicKey": "lifestyle:students:declutter",
+      "title": "7‑Day Student Declutter Challenge: Tiny Steps to a Tidier Home",
+      "permlink": "7-day-student-declutter-challenge-tiny-steps-to-a-tidier-home-mx7wxh62",
+      "opening": "a brief, concrete everyday situation written in the third person (\"Most people...\", \"A lot of parents...\")",
+      "firstSentence": "Most students wake up to a pile of notebooks, half‑finished assignments, and a backpack that looks like a black hole."
     }
   ]
 }
