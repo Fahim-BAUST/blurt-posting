@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-04T17:54:00.000Z",
+  "nextPostAt": "2026-12-05T02:05:00.000Z",
   "history": [
-    {
-      "at": "2026-09-30T17:02:29.484Z",
-      "topicKey": "crypto:skeptics:defi",
-      "title": "Six Common DeFi Missteps and How to Protect Your Hard-Earned Money",
-      "permlink": "six-common-defi-missteps-and-how-to-protect-your-hard-earned-money-muocsdr6",
-      "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
-      "firstSentence": "Are you holding back from trying decentralized finance because the whole concept feels like an unregulated digital casino?"
-    },
     {
       "at": "2026-10-01T01:02:18.765Z",
       "topicKey": "lifestyle:parents:friends",
@@ -1200,6 +1192,14 @@
       "permlink": "simple-hand-hygiene-and-daily-habits-to-keep-seniors-healthy-at-home-mx8t79nf",
       "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
       "firstSentence": "Scrubbing your hands with warm water and plain soap for twenty full seconds cuts down the transmission of respiratory and stomach bugs dramatically."
+    },
+    {
+      "at": "2026-12-04T19:00:44.580Z",
+      "topicKey": "crypto:holders:seed-phrase",
+      "title": "Five Big Myths About Seed Phrases and How to Store Yours Safely",
+      "permlink": "five-big-myths-about-seed-phrases-and-how-to-store-yours-safely-mx9cmu3s",
+      "opening": "a clear statement of what the reader will be able to do after reading",
+      "firstSentence": "After reading this guide, you will be able to spot five dangerous myths about your crypto recovery phrase and set up a reliable offline system to keep your digital assets safe for years to come."
     }
   ]
 }
