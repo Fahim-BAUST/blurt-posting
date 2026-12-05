@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-05T02:05:00.000Z",
+  "nextPostAt": "2026-12-05T19:32:00.000Z",
   "history": [
-    {
-      "at": "2026-10-01T01:02:18.765Z",
-      "topicKey": "lifestyle:parents:friends",
-      "title": "6 Practical Swaps to Keep Adult Friendships Strong When Work and Family Take Over",
-      "permlink": "6-practical-swaps-to-keep-adult-friendships-strong-when-work-and-family-take-over-muotxghp",
-      "opening": "a clear statement of what the reader will be able to do after reading",
-      "firstSentence": "After reading this guide, you will be able to keep your closest adult friendships strong using tiny daily adjustments that fit right into your existing family and work schedule."
-    },
     {
       "at": "2026-10-01T09:03:59.733Z",
       "topicKey": "crypto:creators:blockchain-basics",
@@ -1200,6 +1192,14 @@
       "permlink": "five-big-myths-about-seed-phrases-and-how-to-store-yours-safely-mx9cmu3s",
       "opening": "a clear statement of what the reader will be able to do after reading",
       "firstSentence": "After reading this guide, you will be able to spot five dangerous myths about your crypto recovery phrase and set up a reliable offline system to keep your digital assets safe for years to come."
+    },
+    {
+      "at": "2026-12-05T10:37:43.605Z",
+      "topicKey": "lifestyle:parents:evening",
+      "title": "Building a Full-Day Rhythm for Quieter Evenings When You Work and Raise Kids",
+      "permlink": "building-a-full-day-rhythm-for-quieter-evenings-when-you-work-and-raise-kids-mxaa3tgh",
+      "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
+      "firstSentence": "What time did your brain finally shut off last night, and were you still mentally replying to work messages while brushing your teeth?"
     }
   ]
 }
