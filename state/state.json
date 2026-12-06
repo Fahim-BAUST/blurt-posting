@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-05T19:32:00.000Z",
+  "nextPostAt": "2026-12-06T09:21:00.000Z",
   "history": [
-    {
-      "at": "2026-10-01T09:03:59.733Z",
-      "topicKey": "crypto:creators:blockchain-basics",
-      "title": "Learning the Basics of How Blockchain Works",
-      "permlink": "learning-the-basics-of-how-blockchain-works-mupb4whh",
-      "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
-      "firstSentence": "Understanding the mechanics behind the platform where you post your content helps you protect your work and your earnings."
-    },
     {
       "at": "2026-10-01T18:02:20.157Z",
       "topicKey": "health:family:checkups",
@@ -1200,6 +1192,14 @@
       "permlink": "building-a-full-day-rhythm-for-quieter-evenings-when-you-work-and-raise-kids-mxaa3tgh",
       "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
       "firstSentence": "What time did your brain finally shut off last night, and were you still mentally replying to work messages while brushing your teeth?"
+    },
+    {
+      "at": "2026-12-06T00:57:53.809Z",
+      "topicKey": "health:young-adults:sleep",
+      "title": "Practical Sleep Habits That Help Young Adults Rest Better Tonight",
+      "permlink": "practical-sleep-habits-that-help-young-adults-rest-better-tonight-mxb4u00m",
+      "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
+      "firstSentence": "Lowering your bedroom temperature to around 18 degrees Celsius (65 degrees Fahrenheit) signals to your brain that it is time to rest, helping you fall asleep faster and stay in a deep sleep."
     }
   ]
 }
