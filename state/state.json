@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-06T09:21:00.000Z",
+  "nextPostAt": "2026-12-07T02:46:00.000Z",
   "history": [
-    {
-      "at": "2026-10-01T18:02:20.157Z",
-      "topicKey": "health:family:checkups",
-      "title": "Regular Check‑Ups Made Easy: 6 Simple Swaps for the Whole Family",
-      "permlink": "regular-check-ups-made-easy-6-simple-swaps-for-the-whole-family-mupud7rg",
-      "opening": "a brief, concrete everyday situation written in the third person (\"Most people...\", \"A lot of parents...\")",
-      "firstSentence": "Most people think a yearly physical is something they \"get around to\" when the calendar happens to line up with a free afternoon."
-    },
     {
       "at": "2026-10-02T03:02:29.412Z",
       "topicKey": "technology:students:ai-assistants",
@@ -1200,6 +1192,14 @@
       "permlink": "practical-sleep-habits-that-help-young-adults-rest-better-tonight-mxb4u00m",
       "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
       "firstSentence": "Lowering your bedroom temperature to around 18 degrees Celsius (65 degrees Fahrenheit) signals to your brain that it is time to rest, helping you fall asleep faster and stay in a deep sleep."
+    },
+    {
+      "at": "2026-12-06T17:50:36.302Z",
+      "topicKey": "technology:beginners:wearables",
+      "title": "Smartwatches and Fitness Trackers: A Practical Guide to What They Actually Do",
+      "permlink": "smartwatches-and-fitness-trackers-a-practical-guide-to-what-they-actually-do-mxc50cp4",
+      "opening": "a common mistake people make, stated plainly",
+      "firstSentence": "Many people buy a fitness tracker thinking it will automatically make them lose weight or get into shape just by wearing it."
     }
   ]
 }
