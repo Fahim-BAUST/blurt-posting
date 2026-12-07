@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-07T02:46:00.000Z",
+  "nextPostAt": "2026-12-07T15:07:00.000Z",
   "history": [
-    {
-      "at": "2026-10-02T03:02:29.412Z",
-      "topicKey": "technology:students:ai-assistants",
-      "title": "How Students Can Actually Get the Best Out of AI Assistants",
-      "permlink": "how-students-can-actually-get-the-best-out-of-ai-assistants-muqdnux5",
-      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
-      "firstSentence": "Computer software processes input text by looking for patterns across huge amounts of written data."
-    },
     {
       "at": "2026-10-02T11:04:06.449Z",
       "topicKey": "lifestyle:professionals:morning",
@@ -1200,6 +1192,14 @@
       "permlink": "smartwatches-and-fitness-trackers-a-practical-guide-to-what-they-actually-do-mxc50cp4",
       "opening": "a common mistake people make, stated plainly",
       "firstSentence": "Many people buy a fitness tracker thinking it will automatically make them lose weight or get into shape just by wearing it."
+    },
+    {
+      "at": "2026-12-07T07:57:56.024Z",
+      "topicKey": "crypto:beginners:hot-vs-cold",
+      "title": "A Plain English Guide to Hot Wallets and Hardware Storage",
+      "permlink": "a-plain-english-guide-to-hot-wallets-and-hardware-storage-mxcza140",
+      "opening": "a clear statement of what the reader will be able to do after reading",
+      "firstSentence": "By reading this guide, you will be able to confidently pick the right crypto wallet setup for your needs, keep your digital assets secure, and avoid the trap of trusting common security myths."
     }
   ]
 }
