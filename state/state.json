@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-07T15:07:00.000Z",
+  "nextPostAt": "2026-12-08T06:20:00.000Z",
   "history": [
-    {
-      "at": "2026-10-02T11:04:06.449Z",
-      "topicKey": "lifestyle:professionals:morning",
-      "title": "Building a Morning Routine That Does Not Feel Like a Second Job",
-      "permlink": "building-a-morning-routine-that-does-not-feel-like-a-second-job-muquv7vr",
-      "opening": "a common mistake people make, stated plainly",
-      "firstSentence": "Setting your alarm for 5:00 AM to squeeze in a workout, a journal session, and a healthy breakfast usually backfires by Thursday."
-    },
     {
       "at": "2026-10-02T20:02:28.683Z",
       "topicKey": "crypto:beginners:stablecoins",
@@ -1200,6 +1192,14 @@
       "permlink": "a-plain-english-guide-to-hot-wallets-and-hardware-storage-mxcza140",
       "opening": "a clear statement of what the reader will be able to do after reading",
       "firstSentence": "By reading this guide, you will be able to confidently pick the right crypto wallet setup for your needs, keep your digital assets secure, and avoid the trap of trusting common security myths."
+    },
+    {
+      "at": "2026-12-07T21:51:41.894Z",
+      "topicKey": "health:family:strength",
+      "title": "Household Strength Exercises Everyone in Your Home Can Do Together",
+      "permlink": "household-strength-exercises-everyone-in-your-home-can-do-together-mxdt28ja",
+      "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
+      "firstSentence": "How often do the kids, parents, and grandparents in your house get to move their bodies in the same room without it feeling like a chore?"
     }
   ]
 }
