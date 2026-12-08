@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-08T06:20:00.000Z",
+  "nextPostAt": "2026-12-08T14:59:00.000Z",
   "history": [
-    {
-      "at": "2026-10-02T20:02:28.683Z",
-      "topicKey": "crypto:beginners:stablecoins",
-      "title": "Understanding Stablecoins: How They Work and Why They Matter",
-      "permlink": "understanding-stablecoins-how-they-work-and-why-they-matter-mure3kge",
-      "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
-      "firstSentence": "Keep your digital funds stable by understanding the mechanisms behind the coins that aim to track the value of the dollar."
-    },
     {
       "at": "2026-10-03T04:02:19.165Z",
       "topicKey": "technology:enthusiasts:learning",
@@ -1200,6 +1192,14 @@
       "permlink": "household-strength-exercises-everyone-in-your-home-can-do-together-mxdt28ja",
       "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
       "firstSentence": "How often do the kids, parents, and grandparents in your house get to move their bodies in the same room without it feeling like a chore?"
+    },
+    {
+      "at": "2026-12-08T07:41:39.747Z",
+      "topicKey": "lifestyle:professionals:green",
+      "title": "Seven Days to a Greener Home Without Overhauling Your Busy Schedule",
+      "permlink": "seven-days-to-a-greener-home-without-overhauling-your-busy-schedule-mxee4y87",
+      "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
+      "firstSentence": "Turning off your power strips before leaving for work can trim your monthly electricity usage by several percentage points without changing your daily routine."
     }
   ]
 }
