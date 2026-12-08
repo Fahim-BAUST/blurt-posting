@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-08T14:59:00.000Z",
+  "nextPostAt": "2026-12-09T04:14:00.000Z",
   "history": [
-    {
-      "at": "2026-10-03T04:02:19.165Z",
-      "topicKey": "technology:enthusiasts:learning",
-      "title": "How to Build Serious Tech Skills Online Without Spending a Dime",
-      "permlink": "how-to-build-serious-tech-skills-online-without-spending-a-dime-murv8nic",
-      "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
-      "firstSentence": "Which programming language or software tool has been sitting on your mental to-do list for months because you assume learning it requires an expensive bootcamp?"
-    },
     {
       "at": "2026-10-03T12:02:01.450Z",
       "topicKey": "lifestyle:retirees:focus",
@@ -1200,6 +1192,14 @@
       "permlink": "seven-days-to-a-greener-home-without-overhauling-your-busy-schedule-mxee4y87",
       "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
       "firstSentence": "Turning off your power strips before leaving for work can trim your monthly electricity usage by several percentage points without changing your daily routine."
+    },
+    {
+      "at": "2026-12-08T19:47:00.574Z",
+      "topicKey": "health:midlife:hydration",
+      "title": "A Simple Daily Fluid Routine for Staying Hydrated in Your 40s and 50s",
+      "permlink": "a-simple-daily-fluid-routine-for-staying-hydrated-in-your-40s-and-50s-mxf41qzj",
+      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
+      "firstSentence": "Water makes up more than half of the human body, keeping our joints moving smoothly and helping our minds stay clear."
     }
   ]
 }
