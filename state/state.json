@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-09T12:35:00.000Z",
+  "nextPostAt": "2026-12-10T03:33:00.000Z",
   "history": [
-    {
-      "at": "2026-10-03T20:02:32.653Z",
-      "topicKey": "crypto:holders:wallet-security",
-      "title": "Simple Habits to Keep Your Small Crypto Stash Safe",
-      "permlink": "simple-habits-to-keep-your-small-crypto-stash-safe-mustjicq",
-      "opening": "a common mistake people make, stated plainly",
-      "firstSentence": "Leaving your secret recovery phrase in a screenshot on your phone or saved in a digital notepad is the easiest way to lose your crypto."
-    },
     {
       "at": "2026-10-04T04:02:20.863Z",
       "topicKey": "health:midlife:stress",
@@ -1200,6 +1192,14 @@
       "permlink": "six-common-defi-mistakes-that-can-risk-your-crypto-earnings-mxfnaxg0",
       "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
       "firstSentence": "How many tokens from your content payouts are sitting completely idle in your primary wallet right now?"
+    },
+    {
+      "at": "2026-12-09T18:53:19.169Z",
+      "topicKey": "technology:enthusiasts:passkeys",
+      "title": "Setting Up Passkeys and Two-Factor Authentication Without the Confusion",
+      "permlink": "setting-up-passkeys-and-two-factor-authentication-without-the-confusion-mxghkjzj",
+      "opening": "a brief, concrete everyday situation written in the third person (\"Most people...\", \"A lot of parents...\")",
+      "firstSentence": "Most internet users log into dozens of websites every week using recycled passwords, hoping that a random data leak elsewhere won't compromise their primary email account."
     }
   ]
 }
