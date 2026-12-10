@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-10T03:33:00.000Z",
+  "nextPostAt": "2026-12-10T16:11:00.000Z",
   "history": [
-    {
-      "at": "2026-10-04T04:02:20.863Z",
-      "topicKey": "health:midlife:stress",
-      "title": "How to Steady Your Mind When Daily Demands Pile Up",
-      "permlink": "how-to-steady-your-mind-when-daily-demands-pile-up-mutaojdp",
-      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
-      "firstSentence": "Constant physical tension in your shoulders and neck is often one of the first signs that your mind is carrying too much weight."
-    },
     {
       "at": "2026-10-04T13:02:46.623Z",
       "topicKey": "crypto:creators:fees",
@@ -1200,6 +1192,14 @@
       "permlink": "setting-up-passkeys-and-two-factor-authentication-without-the-confusion-mxghkjzj",
       "opening": "a brief, concrete everyday situation written in the third person (\"Most people...\", \"A lot of parents...\")",
       "firstSentence": "Most internet users log into dozens of websites every week using recycled passwords, hoping that a random data leak elsewhere won't compromise their primary email account."
+    },
+    {
+      "at": "2026-12-10T08:15:16.730Z",
+      "topicKey": "health:family:balance",
+      "title": "Family Balance and Stretching Routines for Every Generation",
+      "permlink": "family-balance-and-stretching-routines-for-every-generation-mxha7vyx",
+      "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
+      "firstSentence": "Standing on one leg while brushing your teeth for thirty seconds is one of the easiest ways to test and build your daily balance."
     }
   ]
 }
