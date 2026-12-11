@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-10T16:11:00.000Z",
+  "nextPostAt": "2026-12-11T09:49:00.000Z",
   "history": [
-    {
-      "at": "2026-10-04T13:02:46.623Z",
-      "topicKey": "crypto:creators:fees",
-      "title": "Why Moving Your Crypto Costs Money and How to Stop Wasting Coins on Fees",
-      "permlink": "why-moving-your-crypto-costs-money-and-how-to-stop-wasting-coins-on-fees-muttzj6c",
-      "opening": "a common belief that turns out to be only half true",
-      "firstSentence": "Many people believe that because blockchain networks operate without middleman banks, moving your digital tokens around should be entirely free of charge."
-    },
     {
       "at": "2026-10-04T21:57:25.991Z",
       "topicKey": "technology:parents:passkeys",
@@ -1200,6 +1192,14 @@
       "permlink": "family-balance-and-stretching-routines-for-every-generation-mxha7vyx",
       "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
       "firstSentence": "Standing on one leg while brushing your teeth for thirty seconds is one of the easiest ways to test and build your daily balance."
+    },
+    {
+      "at": "2026-12-11T01:59:52.674Z",
+      "topicKey": "lifestyle:parents:self-care",
+      "title": "Six Budget-Friendly Self-Care Swaps for Exhausted Working Parents",
+      "permlink": "six-budget-friendly-self-care-swaps-for-exhausted-working-parents-mxic8z4t",
+      "opening": "a common mistake people make, stated plainly",
+      "firstSentence": "Most working parents assume self-care requires a paid spa afternoon, a gym membership, or buying specialized wellness products."
     }
   ]
 }
