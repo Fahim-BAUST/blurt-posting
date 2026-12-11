@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-11T09:49:00.000Z",
+  "nextPostAt": "2026-12-12T01:16:00.000Z",
   "history": [
-    {
-      "at": "2026-10-04T21:57:25.991Z",
-      "topicKey": "technology:parents:passkeys",
-      "title": "Making Family Accounts Safer with Passkeys and Simple Double Checks",
-      "permlink": "making-family-accounts-safer-with-passkeys-and-simple-double-checks-muud33g4",
-      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
-      "firstSentence": "Children learn to lock the front door behind them long before they ever get their first set of house keys."
-    },
     {
       "at": "2026-10-05T06:02:34.101Z",
       "topicKey": "lifestyle:remote:declutter",
@@ -1200,6 +1192,14 @@
       "permlink": "six-budget-friendly-self-care-swaps-for-exhausted-working-parents-mxic8z4t",
       "opening": "a common mistake people make, stated plainly",
       "firstSentence": "Most working parents assume self-care requires a paid spa afternoon, a gym membership, or buying specialized wellness products."
+    },
+    {
+      "at": "2026-12-11T18:02:58.223Z",
+      "topicKey": "crypto:skeptics:keys",
+      "title": "6 Mistakes Beginners Make with Crypto Keys and How to Avoid Them",
+      "permlink": "6-mistakes-beginners-make-with-crypto-keys-and-how-to-avoid-them-mxjanigl",
+      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
+      "firstSentence": "Banks handle traditional money by tracking account balances on their private computer systems."
     }
   ]
 }
