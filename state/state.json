@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-12T01:16:00.000Z",
+  "nextPostAt": "2026-12-12T18:23:00.000Z",
   "history": [
-    {
-      "at": "2026-10-05T06:02:34.101Z",
-      "topicKey": "lifestyle:remote:declutter",
-      "title": "Tidy Home, Productive Work: A Checklist for Remote Workers",
-      "permlink": "tidy-home-productive-work-a-checklist-for-remote-workers-muuuezqp",
-      "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
-      "firstSentence": "Is your home office turning into a storage closet?"
-    },
     {
       "at": "2026-10-05T15:03:06.908Z",
       "topicKey": "health:kids:hygiene",
@@ -1200,6 +1192,14 @@
       "permlink": "6-mistakes-beginners-make-with-crypto-keys-and-how-to-avoid-them-mxjanigl",
       "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
       "firstSentence": "Banks handle traditional money by tracking account balances on their private computer systems."
+    },
+    {
+      "at": "2026-12-12T09:29:24.986Z",
+      "topicKey": "health:kids:strength",
+      "title": "Fun Home Strength Moves Kids and Parents Can Do Side by Side",
+      "permlink": "fun-home-strength-moves-kids-and-parents-can-do-side-by-side-mxk7qxlc",
+      "opening": "a common mistake people make, stated plainly",
+      "firstSentence": "A lot of parents think that building strength requires heavy iron weights, complex equipment, or strict gym routines."
     }
   ]
 }
