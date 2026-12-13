@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-13T09:51:00.000Z",
+  "nextPostAt": "2026-12-13T23:05:00.000Z",
   "history": [
-    {
-      "at": "2026-10-05T22:36:33.318Z",
-      "topicKey": "crypto:holders:emotions",
-      "title": "Keeping a Clear Head When Crypto Markets Get Rowdy",
-      "permlink": "keeping-a-clear-head-when-crypto-markets-get-rowdy-muvtx9r7",
-      "opening": "a common belief that turns out to be only half true",
-      "firstSentence": "Many people believe that the most successful investors are those who can spot the next big trend faster than everyone else."
-    },
     {
       "at": "2026-10-06T07:02:51.234Z",
       "topicKey": "technology:seniors:ai-assistants",
@@ -1200,6 +1192,14 @@
       "permlink": "understanding-open-source-software-and-how-it-affects-your-digital-life-mxl67hbl",
       "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
       "firstSentence": "Which apps on your phone or computer were built by a global network of strangers working together without a corporate boss?"
+    },
+    {
+      "at": "2026-12-13T15:02:51.556Z",
+      "topicKey": "crypto:creators:fees",
+      "title": "Why You Pay Transaction Fees on Blurt and Beyond",
+      "permlink": "why-you-pay-transaction-fees-on-blurt-and-beyond-mxlz3lav",
+      "opening": "a common mistake people make, stated plainly",
+      "firstSentence": "Many people assume that because crypto is digital, sending it should be as free as sending an email."
     }
   ]
 }
