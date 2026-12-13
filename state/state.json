@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-12T18:23:00.000Z",
+  "nextPostAt": "2026-12-13T09:51:00.000Z",
   "history": [
-    {
-      "at": "2026-10-05T15:03:06.908Z",
-      "topicKey": "health:kids:hygiene",
-      "title": "Clean Hands, Healthy Days: A Family Hygiene Guide",
-      "permlink": "clean-hands-healthy-days-a-family-hygiene-guide-muvdq54v",
-      "opening": "a clear statement of what the reader will be able to do after reading",
-      "firstSentence": "After reading this, you will be able to teach your children the specific steps for perfect hand washing and establish a simple daily hygiene routine that protects your family from common illnesses."
-    },
     {
       "at": "2026-10-05T22:36:33.318Z",
       "topicKey": "crypto:holders:emotions",
@@ -1200,6 +1192,14 @@
       "permlink": "fun-home-strength-moves-kids-and-parents-can-do-side-by-side-mxk7qxlc",
       "opening": "a common mistake people make, stated plainly",
       "firstSentence": "A lot of parents think that building strength requires heavy iron weights, complex equipment, or strict gym routines."
+    },
+    {
+      "at": "2026-12-13T01:34:04.051Z",
+      "topicKey": "technology:beginners:open-source",
+      "title": "Understanding Open Source Software and How It Affects Your Digital Life",
+      "permlink": "understanding-open-source-software-and-how-it-affects-your-digital-life-mxl67hbl",
+      "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
+      "firstSentence": "Which apps on your phone or computer were built by a global network of strangers working together without a corporate boss?"
     }
   ]
 }
