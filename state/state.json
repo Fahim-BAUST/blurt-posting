@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-13T23:05:00.000Z",
+  "nextPostAt": "2026-12-14T13:57:00.000Z",
   "history": [
-    {
-      "at": "2026-10-06T07:02:51.234Z",
-      "topicKey": "technology:seniors:ai-assistants",
-      "title": "How to Get Real Help from AI Chatbots in Your Daily Life",
-      "permlink": "how-to-get-real-help-from-ai-chatbots-in-your-daily-life-muwc0dhg",
-      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
-      "firstSentence": "Computers and mobile phones are now smart enough to understand full sentences and write back to us in a conversational way."
-    },
     {
       "at": "2026-10-06T16:03:28.761Z",
       "topicKey": "health:seniors:screens",
@@ -1200,6 +1192,14 @@
       "permlink": "why-you-pay-transaction-fees-on-blurt-and-beyond-mxlz3lav",
       "opening": "a common mistake people make, stated plainly",
       "firstSentence": "Many people assume that because crypto is digital, sending it should be as free as sending an email."
+    },
+    {
+      "at": "2026-12-14T05:39:08.658Z",
+      "topicKey": "technology:parents:passkeys",
+      "title": "Simple Steps to Protect Your Family Accounts Using Passkeys and Extra Security",
+      "permlink": "simple-steps-to-protect-your-family-accounts-using-passkeys-and-extra-security-mxmuei83",
+      "opening": "a clear statement of what the reader will be able to do after reading",
+      "firstSentence": "By the time you finish reading this guide, you will know how to replace weak household passwords with passkeys and configure second-step verification to keep your family's online accounts safe."
     }
   ]
 }
