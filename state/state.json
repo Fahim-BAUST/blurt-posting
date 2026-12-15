@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-15T07:19:00.000Z",
+  "nextPostAt": "2026-12-16T00:46:00.000Z",
   "history": [
-    {
-      "at": "2026-10-07T00:04:39.884Z",
-      "topicKey": "lifestyle:students:travel",
-      "title": "How to Spend a Full Day Exploring a New City on a Student Budget",
-      "permlink": "how-to-spend-a-full-day-exploring-a-new-city-on-a-student-budget-muxcifgx",
-      "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
-      "firstSentence": "Booking your accommodation within walking distance of a city's free public parks and historic quarters saves you more money than any discount code ever will."
-    },
     {
       "at": "2026-10-07T08:03:01.848Z",
       "topicKey": "crypto:beginners:seed-phrase",
@@ -1200,6 +1192,14 @@
       "permlink": "practical-senior-healthcare-routine-checks-and-when-to-see-a-doctor-mxnwjtwe",
       "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
       "firstSentence": "Writing down your symptoms and questions on paper before setting foot in a clinic ensures you cover everything that matters during a brief appointment."
+    },
+    {
+      "at": "2026-12-15T17:04:28.776Z",
+      "topicKey": "technology:beginners:battery",
+      "title": "Simple Ways to Keep Your Phone and Laptop Batteries Running Stronger for Longer",
+      "permlink": "simple-ways-to-keep-your-phone-and-laptop-batteries-running-stronger-for-longer-mxoybom1",
+      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
+      "firstSentence": "Rechargeable batteries inside our phones and laptops naturally lose a bit of their energy capacity as time goes on."
     }
   ]
 }
