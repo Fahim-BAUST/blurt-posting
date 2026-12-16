@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-16T15:51:00.000Z",
+  "nextPostAt": "2026-12-17T02:39:00.000Z",
   "history": [
-    {
-      "at": "2026-10-07T17:05:01.813Z",
-      "topicKey": "technology:parents:cloud",
-      "title": "What The Cloud Actually Means For Your Family",
-      "permlink": "what-the-cloud-actually-means-for-your-family-muycymro",
-      "opening": "a common belief that turns out to be only half true",
-      "firstSentence": "People often talk about the cloud as if it is a magical, airy space floating somewhere above our heads."
-    },
     {
       "at": "2026-10-08T01:03:12.189Z",
       "topicKey": "crypto:holders:hot-vs-cold",
@@ -1200,6 +1192,14 @@
       "permlink": "keeping-your-exchange-account-safe-5-common-myths-clear-up-mxpuff1v",
       "opening": "a clear statement of what the reader will be able to do after reading",
       "firstSentence": "After reading this guide, you will be able to lock down your exchange account with proper two-factor authentication, spot sneaky withdrawal traps, and transfer your everyday crypto holdings with confi"
+    },
+    {
+      "at": "2026-12-16T18:54:16.270Z",
+      "topicKey": "health:teens:stress",
+      "title": "Trading Daily Stress Triggers for Calmer Habits: A Teen Guide",
+      "permlink": "trading-daily-stress-triggers-for-calmer-habits-a-teen-guide-mxqhoqhk",
+      "opening": "a common mistake people make, stated plainly",
+      "firstSentence": "Most people try to fix high stress by making massive, overwhelming life changes all at once."
     }
   ]
 }
