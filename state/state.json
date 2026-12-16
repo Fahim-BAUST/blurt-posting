@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-16T00:46:00.000Z",
+  "nextPostAt": "2026-12-16T15:51:00.000Z",
   "history": [
-    {
-      "at": "2026-10-07T08:03:01.848Z",
-      "topicKey": "crypto:beginners:seed-phrase",
-      "title": "Protecting Your Crypto Seed Phrase: Six Mistakes to Avoid",
-      "permlink": "protecting-your-crypto-seed-phrase-six-mistakes-to-avoid-muxtlm46",
-      "opening": "a common mistake people make, stated plainly",
-      "firstSentence": "Many people store their crypto recovery phrase by taking a screenshot on their smartphone, thinking it is just another photo in their gallery."
-    },
     {
       "at": "2026-10-07T17:05:01.813Z",
       "topicKey": "technology:parents:cloud",
@@ -1200,6 +1192,14 @@
       "permlink": "simple-ways-to-keep-your-phone-and-laptop-batteries-running-stronger-for-longer-mxoybom1",
       "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
       "firstSentence": "Rechargeable batteries inside our phones and laptops naturally lose a bit of their energy capacity as time goes on."
+    },
+    {
+      "at": "2026-12-16T08:03:10.595Z",
+      "topicKey": "crypto:holders:exchanges",
+      "title": "Keeping Your Exchange Account Safe: 5 Common Myths Clear Up",
+      "permlink": "keeping-your-exchange-account-safe-5-common-myths-clear-up-mxpuff1v",
+      "opening": "a clear statement of what the reader will be able to do after reading",
+      "firstSentence": "After reading this guide, you will be able to lock down your exchange account with proper two-factor authentication, spot sneaky withdrawal traps, and transfer your everyday crypto holdings with confi"
     }
   ]
 }
