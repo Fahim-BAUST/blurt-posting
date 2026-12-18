@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-18T15:37:00.000Z",
+  "nextPostAt": "2026-12-19T03:25:00.000Z",
   "history": [
-    {
-      "at": "2026-10-09T04:02:30.126Z",
-      "topicKey": "health:midlife:oral",
-      "title": "A Simple Daily Routine to Protect Your Teeth and Gums in Your Forties and Fifties",
-      "permlink": "a-simple-daily-routine-to-protect-your-teeth-and-gums-in-your-forties-and-fifties-mv0fvzzd",
-      "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
-      "firstSentence": "Replacing your manual toothbrush with an electric model that has a pressure sensor is the single easiest way to stop scrubbing away your receding gum line."
-    },
     {
       "at": "2026-10-09T12:03:48.335Z",
       "topicKey": "technology:seniors:wifi",
@@ -1200,6 +1192,14 @@
       "permlink": "rethinking-everyday-self-care-without-spending-extra-money-mxspxqyx",
       "opening": "a common mistake people make, stated plainly",
       "firstSentence": "Spending fifty dollars on a fancy scented candle or a luxury bath soak is standard practice when someone feels burnt out."
+    },
+    {
+      "at": "2026-12-18T20:07:55.169Z",
+      "topicKey": "health:family:oral",
+      "title": "Healthy Smiles for Every Generation: Essential Dental Care Tips",
+      "permlink": "healthy-smiles-for-every-generation-essential-dental-care-tips-mxtf74vu",
+      "opening": "a clear statement of what the reader will be able to do after reading",
+      "firstSentence": "By the time you finish reading this, you will know exactly how to build a daily routine that protects your family's teeth from childhood through the senior years."
     }
   ]
 }
