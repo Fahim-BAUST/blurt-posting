@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-19T17:19:00.000Z",
+  "nextPostAt": "2026-12-20T02:13:00.000Z",
   "history": [
-    {
-      "at": "2026-10-09T21:04:04.184Z",
-      "topicKey": "crypto:creators:volatility",
-      "title": "Managing Your Crypto Earnings Without the Worry",
-      "permlink": "managing-your-crypto-earnings-without-the-worry-mv1gdqpy",
-      "opening": "a common belief that turns out to be only half true",
-      "firstSentence": "Many people believe that if you earn your crypto through hard work, like blogging on Blurt, you have naturally mastered the risks of the market."
-    },
     {
       "at": "2026-10-10T06:04:45.426Z",
       "topicKey": "health:kids:walking",
@@ -1200,6 +1192,14 @@
       "permlink": "how-blockchains-keep-track-of-creator-rewards-without-a-middleman-mxu5xk3j",
       "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
       "firstSentence": "Paper notebooks have been used for centuries to keep track of shared money among friends and business partners."
+    },
+    {
+      "at": "2026-12-19T18:51:12.252Z",
+      "topicKey": "technology:parents:wearables",
+      "title": "What Parents Need to Know About Smartwatches and Fitness Trackers",
+      "permlink": "what-parents-need-to-know-about-smartwatches-and-fitness-trackers-mxurwcq4",
+      "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
+      "firstSentence": "Are you wondering whether giving your child a wearable tracker brings peace of mind or creates hidden digital risks?"
     }
   ]
 }
