@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-19T03:25:00.000Z",
+  "nextPostAt": "2026-12-19T17:19:00.000Z",
   "history": [
-    {
-      "at": "2026-10-09T12:03:48.335Z",
-      "topicKey": "technology:seniors:wifi",
-      "title": "Fixing Your Wi-Fi at Home Without the Headaches",
-      "permlink": "fixing-your-wi-fi-at-home-without-the-headaches-mv0x2yfm",
-      "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
-      "firstSentence": "Is your tablet struggling to load videos or are your video calls with family constantly freezing up?"
-    },
     {
       "at": "2026-10-09T21:04:04.184Z",
       "topicKey": "crypto:creators:volatility",
@@ -1200,6 +1192,14 @@
       "permlink": "healthy-smiles-for-every-generation-essential-dental-care-tips-mxtf74vu",
       "opening": "a clear statement of what the reader will be able to do after reading",
       "firstSentence": "By the time you finish reading this, you will know exactly how to build a daily routine that protects your family's teeth from childhood through the senior years."
+    },
+    {
+      "at": "2026-12-19T08:36:17.902Z",
+      "topicKey": "crypto:creators:blockchain-basics",
+      "title": "How Blockchains Keep Track of Creator Rewards Without a Middleman",
+      "permlink": "how-blockchains-keep-track-of-creator-rewards-without-a-middleman-mxu5xk3j",
+      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
+      "firstSentence": "Paper notebooks have been used for centuries to keep track of shared money among friends and business partners."
     }
   ]
 }
