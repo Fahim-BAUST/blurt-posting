@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-20T14:58:00.000Z",
+  "nextPostAt": "2026-12-21T01:14:00.000Z",
   "history": [
-    {
-      "at": "2026-10-10T15:02:10.418Z",
-      "topicKey": "lifestyle:parents:weekend",
-      "title": "How Working Parents Can Reclaim Weekend Rest and Have Real Fun",
-      "permlink": "how-working-parents-can-reclaim-weekend-rest-and-have-real-fun-mv2iw6yq",
-      "opening": "a common mistake people make, stated plainly",
-      "firstSentence": "Trying to cram a full week of neglected household chores into Saturday morning is the single biggest mistake parents make when trying to reset."
-    },
     {
       "at": "2026-10-10T23:32:20.083Z",
       "topicKey": "crypto:beginners:emotions",
@@ -1200,6 +1192,14 @@
       "permlink": "why-moving-more-matters-a-realistic-guide-to-staying-active-mxvgdhxe",
       "opening": "a common belief that turns out to be only half true",
       "firstSentence": "People often say that you need to join a gym or play a competitive sport to get enough exercise, but that is only half true."
+    },
+    {
+      "at": "2026-12-20T17:44:50.276Z",
+      "topicKey": "crypto:holders:emotions",
+      "title": "Keeping Your Cool with Crypto by Avoiding Six Common Mistakes",
+      "permlink": "keeping-your-cool-with-crypto-by-avoiding-six-common-mistakes-mxw4yv23",
+      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
+      "firstSentence": "Prices of items bought and sold in open markets naturally move up and down over time."
     }
   ]
 }
