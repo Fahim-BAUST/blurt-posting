@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-20T02:13:00.000Z",
+  "nextPostAt": "2026-12-20T14:58:00.000Z",
   "history": [
-    {
-      "at": "2026-10-10T06:04:45.426Z",
-      "topicKey": "health:kids:walking",
-      "title": "Easy Daily Swaps to Keep Your Kids and Family Moving More",
-      "permlink": "easy-daily-swaps-to-keep-your-kids-and-family-moving-more-mv1zp1w0",
-      "opening": "a clear statement of what the reader will be able to do after reading",
-      "firstSentence": "By the time you finish this guide, you will know how to replace six sluggish family habits with quick physical activity routines that get both you and your kids moving without adding extra hours to yo"
-    },
     {
       "at": "2026-10-10T15:02:10.418Z",
       "topicKey": "lifestyle:parents:weekend",
@@ -1200,6 +1192,14 @@
       "permlink": "what-parents-need-to-know-about-smartwatches-and-fitness-trackers-mxurwcq4",
       "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
       "firstSentence": "Are you wondering whether giving your child a wearable tracker brings peace of mind or creates hidden digital risks?"
+    },
+    {
+      "at": "2026-12-20T06:16:22.657Z",
+      "topicKey": "health:teens:walking",
+      "title": "Why Moving More Matters: A Realistic Guide to Staying Active",
+      "permlink": "why-moving-more-matters-a-realistic-guide-to-staying-active-mxvgdhxe",
+      "opening": "a common belief that turns out to be only half true",
+      "firstSentence": "People often say that you need to join a gym or play a competitive sport to get enough exercise, but that is only half true."
     }
   ]
 }
