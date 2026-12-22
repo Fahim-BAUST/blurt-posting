@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-22T00:46:00.000Z",
+  "nextPostAt": "2026-12-22T11:23:00.000Z",
   "history": [
-    {
-      "at": "2026-10-11T15:02:57.372Z",
-      "topicKey": "technology:students:passwords",
-      "title": "A Practical Student Guide to Master Passwords and Secure Logins",
-      "permlink": "a-practical-student-guide-to-master-passwords-and-secure-logins-mv3yd1rt",
-      "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
-      "firstSentence": "How many times this semester have you hit the \"Forgot Password\" button while rushing to upload an assignment five minutes before midnight?"
-    },
     {
       "at": "2026-10-12T00:02:28.258Z",
       "topicKey": "lifestyle:everyone:green",
@@ -1200,6 +1192,14 @@
       "permlink": "weekend-reset-for-students-5-myths-that-keep-you-tired-and-what-really-works-mxxh506n",
       "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
       "firstSentence": "Plan one simple, low‑key activity for Saturday morning and stick to a set start‑time."
+    },
+    {
+      "at": "2026-12-22T03:56:14.431Z",
+      "topicKey": "health:kids:hygiene",
+      "title": "Clean Hands for Kids: A Simple Guide to Staying Healthy",
+      "permlink": "clean-hands-for-kids-a-simple-guide-to-staying-healthy-mxy68zfc",
+      "opening": "a brief, concrete everyday situation written in the third person (\"Most people...\", \"A lot of parents...\")",
+      "firstSentence": "Many parents have watched their child walk through the front door after school, drop their backpack on the floor, and immediately head for the snack cupboard without a second thought."
     }
   ]
 }
