@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-22T20:23:00.000Z",
+  "nextPostAt": "2026-12-23T07:12:00.000Z",
   "history": [
-    {
-      "at": "2026-10-12T07:38:30.933Z",
-      "topicKey": "crypto:holders:nfts",
-      "title": "The Beginner’s Guide to NFT Mistakes: What to Watch Out For",
-      "permlink": "the-beginner-s-guide-to-nft-mistakes-what-to-watch-out-for-mv4xxcgn",
-      "opening": "a common belief that turns out to be only half true",
-      "firstSentence": "A common belief that turns out to be only half true is that NFTs are just digital pictures you can collect."
-    },
     {
       "at": "2026-10-12T16:05:01.687Z",
       "topicKey": "technology:beginners:smart-home",
@@ -1200,6 +1192,14 @@
       "permlink": "taking-control-of-your-digital-assets-a-guide-to-keys-and-ownership-mxymeo60",
       "opening": "a common mistake people make, stated plainly",
       "firstSentence": "Many people assume that because their crypto balance shows up on a website or app, they actually own those coins."
+    },
+    {
+      "at": "2026-12-22T23:33:46.731Z",
+      "topicKey": "technology:beginners:deepfakes",
+      "title": "Simple Ways to Spot Synthetic Media and Fake Photos Online",
+      "permlink": "simple-ways-to-spot-synthetic-media-and-fake-photos-online-mxzcbb4m",
+      "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
+      "firstSentence": "Did a strange video on your social media feed make you pause and doubt your eyes this morning?"
     }
   ]
 }
