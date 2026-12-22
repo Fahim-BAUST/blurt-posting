@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-22T11:23:00.000Z",
+  "nextPostAt": "2026-12-22T20:23:00.000Z",
   "history": [
-    {
-      "at": "2026-10-12T00:02:28.258Z",
-      "topicKey": "lifestyle:everyone:green",
-      "title": "A Practical One Day Guide to Lighter Living at Home",
-      "permlink": "a-practical-one-day-guide-to-lighter-living-at-home-mv4hmv7r",
-      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
-      "firstSentence": "Waste that goes into household trash cans eventually ends up buried underground or drifting through waterways."
-    },
     {
       "at": "2026-10-12T07:38:30.933Z",
       "topicKey": "crypto:holders:nfts",
@@ -1200,6 +1192,14 @@
       "permlink": "clean-hands-for-kids-a-simple-guide-to-staying-healthy-mxy68zfc",
       "opening": "a brief, concrete everyday situation written in the third person (\"Most people...\", \"A lot of parents...\")",
       "firstSentence": "Many parents have watched their child walk through the front door after school, drop their backpack on the floor, and immediately head for the snack cupboard without a second thought."
+    },
+    {
+      "at": "2026-12-22T11:28:33.566Z",
+      "topicKey": "crypto:creators:keys",
+      "title": "Taking Control of Your Digital Assets: A Guide to Keys and Ownership",
+      "permlink": "taking-control-of-your-digital-assets-a-guide-to-keys-and-ownership-mxymeo60",
+      "opening": "a common mistake people make, stated plainly",
+      "firstSentence": "Many people assume that because their crypto balance shows up on a website or app, they actually own those coins."
     }
   ]
 }
