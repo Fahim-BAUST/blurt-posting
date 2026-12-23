@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-23T07:12:00.000Z",
+  "nextPostAt": "2026-12-23T19:23:00.000Z",
   "history": [
-    {
-      "at": "2026-10-12T16:05:01.687Z",
-      "topicKey": "technology:beginners:smart-home",
-      "title": "Smart Home Devices: Simple Benefits and Real Privacy Trade‑offs",
-      "permlink": "smart-home-devices-simple-benefits-and-real-privacy-trade-offs-mv5g0q20",
-      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
-      "firstSentence": "A light turns on when you flip a switch."
-    },
     {
       "at": "2026-10-13T00:04:15.295Z",
       "topicKey": "lifestyle:parents:meal-prep",
@@ -1200,6 +1192,14 @@
       "permlink": "simple-ways-to-spot-synthetic-media-and-fake-photos-online-mxzcbb4m",
       "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
       "firstSentence": "Did a strange video on your social media feed make you pause and doubt your eyes this morning?"
+    },
+    {
+      "at": "2026-12-23T10:54:10.309Z",
+      "topicKey": "health:family:mood",
+      "title": "Small Daily Habits for a Better Family Mood",
+      "permlink": "small-daily-habits-for-a-better-family-mood-my00mapz",
+      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
+      "firstSentence": "Morning daylight helps the human body wake up and set a steady mood for the rest of the day."
     }
   ]
 }
