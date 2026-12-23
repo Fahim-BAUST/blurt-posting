@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-23T19:23:00.000Z",
+  "nextPostAt": "2026-12-24T07:20:00.000Z",
   "history": [
-    {
-      "at": "2026-10-13T00:04:15.295Z",
-      "topicKey": "lifestyle:parents:meal-prep",
-      "title": "5 Meal‑Planning Myths Every Busy Parent Should Stop Believing",
-      "permlink": "5-meal-planning-myths-every-busy-parent-should-stop-believing-mv5x50hg",
-      "opening": "a clear statement of what the reader will be able to do after reading",
-      "firstSentence": "After reading this, you’ll be able to plan a week’s worth of meals in under an hour and cook them without feeling rushed."
-    },
     {
       "at": "2026-10-13T09:02:30.996Z",
       "topicKey": "health:seniors:oral",
@@ -1200,6 +1192,14 @@
       "permlink": "small-daily-habits-for-a-better-family-mood-my00mapz",
       "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
       "firstSentence": "Morning daylight helps the human body wake up and set a steady mood for the rest of the day."
+    },
+    {
+      "at": "2026-12-23T22:52:59.828Z",
+      "topicKey": "lifestyle:professionals:evening",
+      "title": "Realistic Evening Routines That Actually Help You Sleep Better",
+      "permlink": "realistic-evening-routines-that-actually-help-you-sleep-better-my0qapl2",
+      "opening": "a common mistake people make, stated plainly",
+      "firstSentence": "Collapsing onto the couch to scroll through news feeds for two hours is a common way people try to end their workday, but it leaves the mind wired."
     }
   ]
 }
