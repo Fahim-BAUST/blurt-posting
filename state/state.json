@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-25T06:58:00.000Z",
+  "nextPostAt": "2026-12-25T18:04:00.000Z",
   "history": [
-    {
-      "at": "2026-10-14T02:02:41.316Z",
-      "topicKey": "health:kids:balance",
-      "title": "Balanced Moves: Stretching and Flexibility Tips for Kids and Parents",
-      "permlink": "balanced-moves-stretching-and-flexibility-tips-for-kids-and-parents-mv7gt6au",
-      "opening": "a brief, concrete everyday situation written in the third person (\"Most people...\", \"A lot of parents...\")",
-      "firstSentence": "Most parents notice their kids bouncing off the couch after a screen‑filled afternoon, legs wiggling, eyes bright but bodies tight."
-    },
     {
       "at": "2026-10-14T11:02:21.720Z",
       "topicKey": "crypto:skeptics:fees",
@@ -1200,6 +1192,14 @@
       "permlink": "five-walking-myths-that-hold-seniors-back-and-what-to-do-instead-my249h6m",
       "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
       "firstSentence": "Adding a ten-minute stroll right after breakfast helps stabilize blood sugar and keeps joints loose throughout the rest of the day."
+    },
+    {
+      "at": "2026-12-25T09:30:04.250Z",
+      "topicKey": "lifestyle:retirees:green",
+      "title": "8 Simple Eco-Friendly Habits for a Slower, Greener Home",
+      "permlink": "8-simple-eco-friendly-habits-for-a-slower-greener-home-my2shtv6",
+      "opening": "a common belief that turns out to be only half true",
+      "firstSentence": "Sorting your plastic packaging and dropping it into the recycling bin feels like a full win for the planet, but it turns out that belief is only half true."
     }
   ]
 }
