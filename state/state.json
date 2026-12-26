@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-26T04:57:00.000Z",
+  "nextPostAt": "2026-12-26T16:59:00.000Z",
   "history": [
-    {
-      "at": "2026-10-14T20:02:50.757Z",
-      "topicKey": "lifestyle:remote:self-care",
-      "title": "Simple Self‑Care for Remote Workers: 6 Low‑Cost Habits",
-      "permlink": "simple-self-care-for-remote-workers-6-low-cost-habits-mv8je9iw",
-      "opening": "a clear statement of what the reader will be able to do after reading",
-      "firstSentence": "By the end of this post, you'll have six simple, low‑cost self‑care habits you can start tomorrow while working from home."
-    },
     {
       "at": "2026-10-15T04:03:46.830Z",
       "topicKey": "technology:seniors:ev",
@@ -1200,6 +1192,14 @@
       "permlink": "a-practical-day-routine-for-staying-on-top-of-your-health-in-your-40s-and-50s-my3j6d46",
       "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
       "firstSentence": "How long has that small reminder to call your clinic for a routine check-up been sitting on your fridge?"
+    },
+    {
+      "at": "2026-12-26T09:03:38.112Z",
+      "topicKey": "crypto:beginners:seed-phrase",
+      "title": "How to Protect Your Crypto Seed Phrase: A Beginner Safety Checklist",
+      "permlink": "how-to-protect-your-crypto-seed-phrase-a-beginner-safety-checklist-my46zp6f",
+      "opening": "a common belief that turns out to be only half true",
+      "firstSentence": "Setting a strong password on a new crypto wallet app feels like complete security for your funds, but that belief is only half true."
     }
   ]
 }
