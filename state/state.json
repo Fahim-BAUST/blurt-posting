@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-26T16:59:00.000Z",
+  "nextPostAt": "2026-12-27T02:45:00.000Z",
   "history": [
-    {
-      "at": "2026-10-15T04:03:46.830Z",
-      "topicKey": "technology:seniors:ev",
-      "title": "Electric Cars: A Practical Look for Your Daily Drives",
-      "permlink": "electric-cars-a-practical-look-for-your-daily-drives-mv90kr4h",
-      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
-      "firstSentence": "Cars require fuel to move and get us where we need to go."
-    },
     {
       "at": "2026-10-15T12:52:29.964Z",
       "topicKey": "crypto:beginners:volatility",
@@ -1200,6 +1192,14 @@
       "permlink": "how-to-protect-your-crypto-seed-phrase-a-beginner-safety-checklist-my46zp6f",
       "opening": "a common belief that turns out to be only half true",
       "firstSentence": "Setting a strong password on a new crypto wallet app feels like complete security for your funds, but that belief is only half true."
+    },
+    {
+      "at": "2026-12-26T19:43:11.354Z",
+      "topicKey": "health:family:breakfast",
+      "title": "Six Simple Breakfast Swaps Every Household Can Try This Week",
+      "permlink": "six-simple-breakfast-swaps-every-household-can-try-this-week-my4tu6ao",
+      "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
+      "firstSentence": "Swapping sugary morning cereals for whole-grain options provides steady energy that lasts through long school and work mornings without the mid-morning crash."
     }
   ]
 }
