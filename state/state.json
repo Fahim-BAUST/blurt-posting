@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-27T02:45:00.000Z",
+  "nextPostAt": "2026-12-27T17:17:00.000Z",
   "history": [
-    {
-      "at": "2026-10-15T12:52:29.964Z",
-      "topicKey": "crypto:beginners:volatility",
-      "title": "A Beginner Guide to Crypto Volatility and Managing Risk Wisely",
-      "permlink": "a-beginner-guide-to-crypto-volatility-and-managing-risk-wisely-mv9jgorn",
-      "opening": "a brief, concrete everyday situation written in the third person (\"Most people...\", \"A lot of parents...\")",
-      "firstSentence": "A lot of people set aside a little extra cash at the end of the month, hoping to see it grow quietly over time."
-    },
     {
       "at": "2026-10-15T21:19:59.933Z",
       "topicKey": "technology:students:cloud",
@@ -1200,6 +1192,14 @@
       "permlink": "six-simple-breakfast-swaps-every-household-can-try-this-week-my4tu6ao",
       "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
       "firstSentence": "Swapping sugary morning cereals for whole-grain options provides steady energy that lasts through long school and work mornings without the mid-morning crash."
+    },
+    {
+      "at": "2026-12-27T09:26:21.678Z",
+      "topicKey": "technology:enthusiasts:cloud",
+      "title": "Understanding Cloud Storage and How to Manage Your Remote Data Step by Step",
+      "permlink": "understanding-cloud-storage-and-how-to-manage-your-remote-data-step-by-step-my5n8s4d",
+      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
+      "firstSentence": "Every photo, message, and file stored on a modern device takes up physical space on a silicon memory chip."
     }
   ]
 }
