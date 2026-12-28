@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-28T04:55:00.000Z",
+  "nextPostAt": "2026-12-28T15:36:00.000Z",
   "history": [
-    {
-      "at": "2026-10-16T07:02:01.762Z",
-      "topicKey": "crypto:skeptics:seed-phrase",
-      "title": "Your Seed Phrase: A Practical Guide to Keeping It Safe",
-      "permlink": "your-seed-phrase-a-practical-guide-to-keeping-it-safe-mvamdtu5",
-      "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
-      "firstSentence": "Your seed phrase is the only way to recover your digital wallet if your computer breaks or you lose access to your device."
-    },
     {
       "at": "2026-10-16T15:02:33.191Z",
       "topicKey": "lifestyle:everyone:declutter",
@@ -1200,6 +1192,14 @@
       "permlink": "a-plain-english-guide-to-stablecoins-and-their-real-world-risks-my6c1s71",
       "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
       "firstSentence": "Did you notice those tokens named after fiat dollars sitting inside your wallet app?"
+    },
+    {
+      "at": "2026-12-28T08:02:41.865Z",
+      "topicKey": "health:seniors:stress",
+      "title": "A Gentle Daily Plan for Managing Stress in Senior Care and Later Life",
+      "permlink": "a-gentle-daily-plan-for-managing-stress-in-senior-care-and-later-life-my6zp1i8",
+      "opening": "a common belief that turns out to be only half true",
+      "firstSentence": "Taking a quiet seat to rest when tension strikes sounds like common sense, but that belief is only half true."
     }
   ]
 }
