@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-29T17:26:00.000Z",
+  "nextPostAt": "2026-12-30T02:09:00.000Z",
   "history": [
-    {
-      "at": "2026-10-17T08:02:28.162Z",
-      "topicKey": "lifestyle:retirees:digital-detox",
-      "title": "Simple Ways to Put Down Your Phone and Enjoy Quiet Days",
-      "permlink": "simple-ways-to-put-down-your-phone-and-enjoy-quiet-days-mvc3zevw",
-      "opening": "a clear statement of what the reader will be able to do after reading",
-      "firstSentence": "After reading this guide, you will be able to set gentle boundaries with your phone so your days feel more relaxed, unhurried, and genuinely your own."
-    },
     {
       "at": "2026-10-17T16:23:06.407Z",
       "topicKey": "health:young-adults:screens",
@@ -1200,6 +1192,14 @@
       "permlink": "working-from-anywhere-a-realistic-guide-to-budget-travel-my8jbun2",
       "opening": "a common mistake people make, stated plainly",
       "firstSentence": "Many people assume that working remotely means you need a massive salary to live out of a suitcase, but that belief is only half true."
+    },
+    {
+      "at": "2026-12-29T18:01:43.207Z",
+      "topicKey": "crypto:skeptics:wallet-security",
+      "title": "How to Keep Your Crypto Wallet Secure: A Plain‑Language Checklist",
+      "permlink": "how-to-keep-your-crypto-wallet-secure-a-plain-language-checklist-my90j80i",
+      "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
+      "firstSentence": "Use a hardware wallet for the bulk of your crypto holdings to keep them offline."
     }
   ]
 }
