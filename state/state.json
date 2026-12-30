@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-30T02:09:00.000Z",
+  "nextPostAt": "2026-12-30T11:07:00.000Z",
   "history": [
-    {
-      "at": "2026-10-17T16:23:06.407Z",
-      "topicKey": "health:young-adults:screens",
-      "title": "Easy Eye Care Upgrades for Anyone Glued to a Monitor",
-      "permlink": "easy-eye-care-upgrades-for-anyone-glued-to-a-monitor-mvclv8i1",
-      "opening": "a common belief that turns out to be only half true",
-      "firstSentence": "Many people believe that screen light itself is permanently damaging their eyes, but ophthalmic specialists point out that digital eye strain is usually caused by how we use our screens rather than st"
-    },
     {
       "at": "2026-10-18T00:03:09.822Z",
       "topicKey": "technology:beginners:solar",
@@ -1200,6 +1192,14 @@
       "permlink": "how-to-keep-your-crypto-wallet-secure-a-plain-language-checklist-my90j80i",
       "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
       "firstSentence": "Use a hardware wallet for the bulk of your crypto holdings to keep them offline."
+    },
+    {
+      "at": "2026-12-30T03:44:22.206Z",
+      "topicKey": "lifestyle:parents:work-life",
+      "title": "A Seven-Day Work-Life Balance Reset for Busy Parents",
+      "permlink": "a-seven-day-work-life-balance-reset-for-busy-parents-my9lcj0f",
+      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
+      "firstSentence": "A day has twenty-four hours, and no amount of careful planning can stretch it further."
     }
   ]
 }
