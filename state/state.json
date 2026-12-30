@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-30T11:07:00.000Z",
+  "nextPostAt": "2026-12-30T19:02:00.000Z",
   "history": [
-    {
-      "at": "2026-10-18T00:03:09.822Z",
-      "topicKey": "technology:beginners:solar",
-      "title": "A Friendly Checklist for Understanding Home Solar Power and Batteries",
-      "permlink": "a-friendly-checklist-for-understanding-home-solar-power-and-batteries-mvd2avep",
-      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
-      "firstSentence": "The sun shines down on roofs everywhere, giving off free light and warmth."
-    },
     {
       "at": "2026-10-18T08:02:59.174Z",
       "topicKey": "crypto:beginners:defi",
@@ -1200,6 +1192,14 @@
       "permlink": "a-seven-day-work-life-balance-reset-for-busy-parents-my9lcj0f",
       "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
       "firstSentence": "A day has twenty-four hours, and no amount of careful planning can stretch it further."
+    },
+    {
+      "at": "2026-12-30T11:23:37.898Z",
+      "topicKey": "health:kids:sleep",
+      "title": "Easy Evening Swaps That Help School-Age Kids Sleep Soundly",
+      "permlink": "easy-evening-swaps-that-help-school-age-kids-sleep-soundly-mya1r535",
+      "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
+      "firstSentence": "How many times did you have to walk back into your child's room after bedtime last night?"
     }
   ]
 }
