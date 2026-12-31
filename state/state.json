@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-31T07:20:00.000Z",
+  "nextPostAt": "2026-12-31T21:40:00.000Z",
   "history": [
-    {
-      "at": "2026-10-18T16:01:12.865Z",
-      "topicKey": "technology:students:ai-safety",
-      "title": "Smart Ways to Use AI for Schoolwork Without Risking Your Privacy or Grades",
-      "permlink": "smart-ways-to-use-ai-for-schoolwork-without-risking-your-privacy-or-grades-mve0ixky",
-      "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
-      "firstSentence": "Treating an AI chat tool like a helpful study assistant rather than an all-knowing oracle keeps your personal data safe and your homework accurate."
-    },
     {
       "at": "2026-10-19T00:29:41.473Z",
       "topicKey": "health:teens:hydration",
@@ -1200,6 +1192,14 @@
       "permlink": "simple-daily-swaps-to-read-more-pages-without-changing-your-schedule-myasxd4t",
       "opening": "a brief, concrete everyday situation written in the third person (\"Most people...\", \"A lot of parents...\")",
       "firstSentence": "Most people end their evening staring at short video clips on a couch until their eyes burn, wondering where all their free hours vanished."
+    },
+    {
+      "at": "2026-12-31T14:29:07.928Z",
+      "topicKey": "technology:students:ev",
+      "title": "Switching to Electric: A Simple Guide for Students",
+      "permlink": "switching-to-electric-a-simple-guide-for-students-mybntjwz",
+      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
+      "firstSentence": "Gasoline burns to create movement in traditional cars."
     }
   ]
 }
