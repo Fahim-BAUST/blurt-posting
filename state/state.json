@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2026-12-30T19:02:00.000Z",
+  "nextPostAt": "2026-12-31T07:20:00.000Z",
   "history": [
-    {
-      "at": "2026-10-18T08:02:59.174Z",
-      "topicKey": "crypto:beginners:defi",
-      "title": "A Friendly Look at DeFi: Banking Without the Bank",
-      "permlink": "a-friendly-look-at-defi-banking-without-the-bank-mvdjfxh2",
-      "opening": "a brief, concrete everyday situation written in the third person (\"Most people...\", \"A lot of parents...\")",
-      "firstSentence": "Most people rely on a bank to store their savings, move money, or take out a loan."
-    },
     {
       "at": "2026-10-18T16:01:12.865Z",
       "topicKey": "technology:students:ai-safety",
@@ -1200,6 +1192,14 @@
       "permlink": "easy-evening-swaps-that-help-school-age-kids-sleep-soundly-mya1r535",
       "opening": "a short, specific question aimed at the reader (not \"Have you ever...\")",
       "firstSentence": "How many times did you have to walk back into your child's room after bedtime last night?"
+    },
+    {
+      "at": "2026-12-31T00:04:17.797Z",
+      "topicKey": "lifestyle:everyone:reading",
+      "title": "Simple Daily Swaps to Read More Pages Without Changing Your Schedule",
+      "permlink": "simple-daily-swaps-to-read-more-pages-without-changing-your-schedule-myasxd4t",
+      "opening": "a brief, concrete everyday situation written in the third person (\"Most people...\", \"A lot of parents...\")",
+      "firstSentence": "Most people end their evening staring at short video clips on a couch until their eyes burn, wondering where all their free hours vanished."
     }
   ]
 }
