@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2027-01-01T17:08:00.000Z",
+  "nextPostAt": "2027-01-02T01:01:00.000Z",
   "history": [
-    {
-      "at": "2026-10-19T17:47:09.682Z",
-      "topicKey": "lifestyle:everyone:friends",
-      "title": "6 Simple Ways to Keep Your Friendships Fresh Every Day",
-      "permlink": "6-simple-ways-to-keep-your-friendships-fresh-every-day-mvfjr14r",
-      "opening": "a clear statement of what the reader will be able to do after reading",
-      "firstSentence": "After reading this, you'll be able to strengthen your friendships with just a few minutes each day."
-    },
     {
       "at": "2026-10-20T02:04:32.005Z",
       "topicKey": "crypto:beginners:exchanges",
@@ -1200,6 +1192,14 @@
       "permlink": "stepping-away-from-your-screen-for-a-calmer-daily-rhythm-myct0mgz",
       "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
       "firstSentence": "Charging your smartphone in the kitchen instead of on your nightstand cuts out morning screen time before your feet even touch the floor."
+    },
+    {
+      "at": "2027-01-01T17:45:18.357Z",
+      "topicKey": "crypto:holders:dyor",
+      "title": "Six Smart Ways to Research Any Crypto Project Before You Get Involved",
+      "permlink": "six-smart-ways-to-research-any-crypto-project-before-you-get-involved-myda9owj",
+      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
+      "firstSentence": "Anyone with an internet connection can set up a new website and launch a digital token in less than an hour."
     }
   ]
 }
