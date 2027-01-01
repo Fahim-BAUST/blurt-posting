@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2027-01-01T08:55:00.000Z",
+  "nextPostAt": "2027-01-01T17:08:00.000Z",
   "history": [
-    {
-      "at": "2026-10-19T10:03:12.825Z",
-      "topicKey": "crypto:skeptics:emotions",
-      "title": "Keeping a Clear Head When Crypto Markets Get Busy",
-      "permlink": "keeping-a-clear-head-when-crypto-markets-get-busy-mvf36dhj",
-      "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
-      "firstSentence": "Prices in the digital asset market tend to move up and down quite frequently."
-    },
     {
       "at": "2026-10-19T17:47:09.682Z",
       "topicKey": "lifestyle:everyone:friends",
@@ -1200,6 +1192,14 @@
       "permlink": "clearing-up-how-social-blockchain-rewards-really-work-myccbpk5",
       "opening": "a common belief that turns out to be only half true",
       "firstSentence": "Posting daily content on a social blockchain guarantees a steady stream of tokens, but that common belief turns out to be only half true."
+    },
+    {
+      "at": "2027-01-01T09:42:22.785Z",
+      "topicKey": "lifestyle:retirees:digital-detox",
+      "title": "Stepping Away From Your Screen for a Calmer Daily Rhythm",
+      "permlink": "stepping-away-from-your-screen-for-a-calmer-daily-rhythm-myct0mgz",
+      "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
+      "firstSentence": "Charging your smartphone in the kitchen instead of on your nightstand cuts out morning screen time before your feet even touch the floor."
     }
   ]
 }
