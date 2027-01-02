@@ -1,14 +1,6 @@
 {
-  "nextPostAt": "2027-01-02T01:01:00.000Z",
+  "nextPostAt": "2027-01-02T11:37:00.000Z",
   "history": [
-    {
-      "at": "2026-10-20T02:04:32.005Z",
-      "topicKey": "crypto:beginners:exchanges",
-      "title": "Protecting Your Crypto Assets: A Practical Guide to Exchange Security",
-      "permlink": "protecting-your-crypto-assets-a-practical-guide-to-exchange-security-mvg1in2v",
-      "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
-      "firstSentence": "Your digital coins are only as safe as the digital door you put them behind."
-    },
     {
       "at": "2026-10-20T11:02:24.102Z",
       "topicKey": "health:family:stress",
@@ -1200,6 +1192,14 @@
       "permlink": "six-smart-ways-to-research-any-crypto-project-before-you-get-involved-myda9owj",
       "opening": "a simple, widely known fact stated in plain words, without citing any study, organisation or statistic",
       "firstSentence": "Anyone with an internet connection can set up a new website and launch a digital token in less than an hour."
+    },
+    {
+      "at": "2027-01-02T03:43:26.582Z",
+      "topicKey": "technology:parents:smart-home",
+      "title": "How to Keep Smart Home Devices Handy Without Giving Up Family Privacy",
+      "permlink": "how-to-keep-smart-home-devices-handy-without-giving-up-family-privacy-mydvmw6h",
+      "opening": "a direct, useful statement or tip in the very first sentence, no scene-setting",
+      "firstSentence": "Isolating your smart speakers and security cameras on a separate guest Wi-Fi network blocks internet intruders from reaching your main family laptops and phones."
     }
   ]
 }
